@@ -131,9 +131,9 @@ Technical requirements:
 
 Inputs you will receive:
 - VibeCode platform API key: {{vibe_api_UUg2dFT4GrjqktID1umRjoiEoEa6jPaA_a214e4}}
-- VibeCode auth key / app key: {{VIBE_APP_LOCAL_KEY}}
-- Server ID: {{f573a039-fb58-4312-88da-968dfc50087a}}
-- Black Hole app URL: {{https://app-3dfae810.vibecode.bitrix24.tech}}
+- VibeCode auth key / app key: {{vibe_app_local_69e5059e186547_23994135_zZfg5cFJ5QlWcb1GcOz2aQPVk0xn2r0t6xCNxwijwMq9BkOA1K_829e77}}
+- Server ID: {{6da88294-36e7-4f73-8d22-eb251bb66f98}}
+- Black Hole app URL: {{https://app-91025a99.vibecode.bitrix24.tech}}
 - Workspace path: {{WORKSPACE_PATH}}
 - Portal domain: {{b24-xv2c6v.bitrix24.ru}}
 - Bitrix24 application name: Test App
